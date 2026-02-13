@@ -1,0 +1,5 @@
+body {
+    background-image: url('/img/page1.png'); /* Ganti URL gambar dengan URL gambar yang sesuai */
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
